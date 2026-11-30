@@ -50,6 +50,13 @@
 * Stamp the build version in release binaries and images; expose it with `-version`.
 * Build and smoke-test the daemon image in CI against Docker and a simulated UniFi API.
 
+## [0.8.1](https://github.com/j0sh3rs/bollard/compare/v0.8.0...v0.8.1) (2026-11-30)
+
+
+### Chores
+
+* **deps:** Update ghcr.io/j0sh3rs/bollard Docker tag to v0.8.0 ([#40](https://github.com/j0sh3rs/bollard/issues/40)) ([5d1f01c](https://github.com/j0sh3rs/bollard/commit/5d1f01c1fe06b30fe1d2c30c087d118d9a0524c9))
+
 ## [0.8.0](https://github.com/j0sh3rs/bollard/compare/v0.7.2...v0.8.0) (2026-11-27)
 
 
